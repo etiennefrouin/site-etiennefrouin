@@ -74,6 +74,7 @@
   .legend h2{font-size:22px;margin-bottom:8px;}
   .legend .intro{font-size:13px;color:#413F3A;max-width:60ch;margin-bottom:32px;}
   .shapes{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--line);}
+  .shapes-3{grid-template-columns:repeat(3,1fr);}
   .shape-card{
     border-right:1.5px solid var(--line);
     border-bottom:1.5px solid var(--line);
@@ -128,6 +129,8 @@
     .shapes{grid-template-columns:1fr 1fr;}
     .shape-card{border-right:1.5px solid var(--line);}
     .shape-card:nth-child(2n){border-right:none;}
+    .shapes-3{grid-template-columns:1fr;}
+    .shapes-3 .shape-card{border-right:none;}
     .about{grid-template-columns:1fr;}
   }
 
@@ -256,7 +259,7 @@
 <section class="legend wrap" id="comete" style="border-top:1.5px solid var(--line);">
   <h2 style="font-size:20px;" data-i18n="comete.title">Comète</h2>
   <p class="intro" data-i18n="comete.intro">Une quatrième forme, hors du code à trois : le cercle et sa traînée, pour tout ce qui voyage — les tirages qui se multiplient, les vaisseaux qui s'éloignent.</p>
-  <div class="shapes" style="grid-template-columns:1fr 1fr 1fr;">
+  <div class="shapes shapes-3">
     <a class="shape-card" href="serigraphies.html" style="--accent:#5B5850;">
       <svg class="shape-glyph" viewBox="0 0 44 44"><circle cx="30" cy="14" r="8"/><path d="M24 20 L4 40 M27 24 L10 41 M20 16 L2 34" stroke="var(--accent)" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.55"/></svg>
       <span class="letter" data-i18n="comete.serig.letter">Estampes</span>
