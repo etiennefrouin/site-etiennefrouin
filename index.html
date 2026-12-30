@@ -105,15 +105,20 @@
   /* scintillement "battement de cœur" — écho au rythme cardiaque du langage physiologique */
   @keyframes e9-heartbeat{
     0%, 100% { transform:scale(1); }
-    10% { transform:scale(1.4); }
+    10% { transform:translateY(var(--temps1,0px)) scale(1.4); }
     20% { transform:scale(1); }
-    32% { transform:scale(1.4); }
+    32% { transform:translateY(var(--temps2,0px)) scale(1.4); }
     46% { transform:scale(1); }
   }
   .shape-glyph{
     animation:e9-heartbeat 3.2s ease-in-out infinite;
     transform-origin:center;
   }
+  /* rythme du langage : parallélépipède haut (+2), pyramide bas (-1), disque repos (0) ; étoile hors code : haut puis bas */
+  .c-red{--temps1:-28px;--temps2:-28px;}
+  .c-yellow{--temps1:14px;--temps2:14px;}
+  .c-green{--temps1:-14px;--temps2:14px;}
+  #legend .shape-glyph{margin-top:16px;margin-bottom:28px;}
   .shape-card:nth-child(2) .shape-glyph{ animation-delay:0.15s; }
   .shape-card:nth-child(3) .shape-glyph{ animation-delay:0.3s; }
   .shape-card:nth-child(4) .shape-glyph{ animation-delay:0.45s; }
