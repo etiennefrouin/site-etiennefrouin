@@ -1,5 +1,11 @@
 window.E9_TRANSLATIONS = {
  "en": {
+  "police.title": "The E9 INERTION font",
+  "police.intro": "Write in the physiological language: 26 letters and 10 digits in colour, to install on your computer. Vowels take on the colours of the letters around them.",
+  "police.download": "Download the font (OTF, free) ↓",
+  "police.licence": "Request a professional licence →",
+  "police.terms": "Free for personal use. Any commercial use (poster, brand, product, publication) requires a paid licence granted by Étienne Frouin.",
+  "police.install": "To install: open the downloaded file, then click Install. Colours appear in software that supports colour fonts.",
   "nav.legend": "Language",
   "nav.etoile": "Star",
   "nav.serigraphies": "Screen prints",
@@ -206,6 +212,12 @@ window.E9_TRANSLATIONS = {
   "villafrouin.teaser.official": "Villa's official site →"
  },
  "de": {
+  "police.title": "Die Schrift E9 INERTION",
+  "police.intro": "Schreiben Sie in der physiologischen Sprache: 26 Buchstaben und 10 Ziffern in Farbe, zur Installation auf Ihrem Computer. Die Vokale nehmen die Farben der umgebenden Buchstaben an.",
+  "police.download": "Schrift herunterladen (OTF, kostenlos) ↓",
+  "police.licence": "Professionelle Lizenz anfragen →",
+  "police.terms": "Kostenlos für den persönlichen Gebrauch. Jede kommerzielle Nutzung (Plakat, Marke, Produkt, Publikation) erfordert eine kostenpflichtige Lizenz von Étienne Frouin.",
+  "police.install": "Installation: Öffnen Sie die heruntergeladene Datei und klicken Sie auf Installieren. Die Farben erscheinen in Programmen, die Farbschriften unterstützen.",
   "nav.legend": "Sprache",
   "nav.etoile": "Stern",
   "nav.serigraphies": "Siebdrucke",
@@ -412,6 +424,12 @@ window.E9_TRANSLATIONS = {
   "villafrouin.teaser.official": "Offizielle Seite der Villa →"
  },
  "es": {
+  "police.title": "La tipografía E9 INERTION",
+  "police.intro": "Escriba con el lenguaje fisiológico: 26 letras y 10 cifras en color, para instalar en su ordenador. Las vocales toman los colores de las letras que las rodean.",
+  "police.download": "Descargar la tipografía (OTF, gratis) ↓",
+  "police.licence": "Solicitar una licencia profesional →",
+  "police.terms": "Gratuita para uso personal. Todo uso comercial (cartel, marca, producto, publicación) requiere una licencia de pago concedida por Étienne Frouin.",
+  "police.install": "Instalación: abra el archivo descargado y haga clic en Instalar. Los colores aparecen en los programas compatibles con tipografías en color.",
   "nav.legend": "Lenguaje",
   "nav.etoile": "Estrella",
   "nav.serigraphies": "Serigrafías",
@@ -618,6 +636,12 @@ window.E9_TRANSLATIONS = {
   "villafrouin.teaser.official": "Sitio oficial de la villa →"
  },
  "it": {
+  "police.title": "Il font E9 INERTION",
+  "police.intro": "Scrivete con il linguaggio fisiologico: 26 lettere e 10 cifre a colori, da installare sul vostro computer. Le vocali prendono i colori delle lettere che le circondano.",
+  "police.download": "Scarica il font (OTF, gratuito) ↓",
+  "police.licence": "Richiedi una licenza professionale →",
+  "police.terms": "Gratuito per uso personale. Ogni uso commerciale (manifesto, marchio, prodotto, pubblicazione) richiede una licenza a pagamento concessa da Étienne Frouin.",
+  "police.install": "Installazione: aprite il file scaricato, poi fate clic su Installa. I colori appaiono nei programmi compatibili con i font a colori.",
   "nav.legend": "Linguaggio",
   "nav.etoile": "Stella",
   "nav.serigraphies": "Serigrafie",
@@ -824,6 +848,12 @@ window.E9_TRANSLATIONS = {
   "villafrouin.teaser.official": "Sito ufficiale della villa →"
  },
  "ru": {
+  "police.title": "Шрифт E9 INERTION",
+  "police.intro": "Пишите на физиологическом языке: 26 букв и 10 цифр в цвете для установки на ваш компьютер. Гласные принимают цвета окружающих их букв.",
+  "police.download": "Скачать шрифт (OTF, бесплатно) ↓",
+  "police.licence": "Запросить профессиональную лицензию →",
+  "police.terms": "Бесплатно для личного использования. Любое коммерческое использование (афиша, бренд, продукт, публикация) требует платной лицензии от Étienne Frouin.",
+  "police.install": "Установка: откройте скачанный файл и нажмите «Установить». Цвета отображаются в программах, поддерживающих цветные шрифты.",
   "nav.legend": "Язык",
   "nav.etoile": "Звезда",
   "nav.serigraphies": "Шелкография",
@@ -1030,6 +1060,12 @@ window.E9_TRANSLATIONS = {
   "villafrouin.teaser.official": "Официальный сайт виллы →"
  },
  "ja": {
+  "police.title": "E9 INERTION フォント",
+  "police.intro": "生理学的言語で書いてみましょう。26文字と10個の数字をカラーで収録し、パソコンにインストールして使えます。母音は周囲の文字の色を帯びます。",
+  "police.download": "フォントをダウンロード（OTF・無料）↓",
+  "police.licence": "商用ライセンスを申請する →",
+  "police.terms": "個人利用は無料です。商用利用（ポスター、ブランド、製品、出版物）には、Étienne Frouin による有料ライセンスが必要です。",
+  "police.install": "インストール方法：ダウンロードしたファイルを開き、「インストール」をクリックしてください。色はカラーフォント対応のソフトで表示されます。",
   "nav.legend": "言語",
   "nav.etoile": "星",
   "nav.serigraphies": "シルクスクリーン",
